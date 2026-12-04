@@ -1,0 +1,17 @@
+services:
+  db:
+    image: mysql:8.4
+    container_name: jan-samadhan-mysql
+    restart: unless-stopped
+    environment:
+      MYSQL_DATABASE: jan_samadhan
+      MYSQL_USER: jan_samadhan
+      MYSQL_PASSWORD: jan_samadhan_dev
+      MYSQL_ROOT_PASSWORD: root_dev_only_change_me
+    ports:
+      - "3306:3306"
+    volumes:
+      - jan_samadhan_mysql:/var/lib/mysql
+
+volumes:
+  jan_samadhan_mysql:
