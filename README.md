@@ -1,6 +1,7 @@
 # JAN-SAMADHAN
 
-JAN-SAMADHAN is an AI-assisted civic innovation and problem-solving platform for Jharkhand. It converts community problems into a structured, traceable lifecycle from reporting and validation through matching, project execution, impact measurement, verification and resolution.
+JAN-SAMADHAN is an AI-assisted civic innovation and problem-solving platform for Jharkhand.
+It converts community problems into a structured, traceable lifecycle from reporting and validation through matching, project execution, impact measurement, verification and resolution.
 
 ## Technology stack
 
@@ -159,6 +160,10 @@ git push -u origin main
 
 This project is not a completely self-contained offline application. The source contains existing integrations for Manus OAuth/Forge services, S3-compatible storage, map proxying and AI-related helpers. GitHub stores the source code, but it does not store service credentials. Configure those services through `.env` on the machine/deployment where the app runs.
 
+This website or APP is built with the help of my knowledge and MANUS + other AI and then deployed on GitHub .
+
+This site is a prototype built by me for Smart India Hackathon 2026 Competition .
+
 ## Security
 
 Never commit:
@@ -168,7 +173,5 @@ Never commit:
 - database passwords
 - JWT secrets
 - `.env` files
-- private certificates
-
-If a real credential has ever been pushed to a public repository, rotate it immediately.
+- private certificates.
 
