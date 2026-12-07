@@ -102,7 +102,7 @@ pnpm dev
 ```
 
 Open the URL printed by the terminal, normally:
-
+### LOCAL HOST LINK :
 `http://localhost:3000`
 
 The server automatically looks for the next available port if 3000 is already in use.
@@ -164,14 +164,4 @@ This website or APP is built with the help of my knowledge and MANUS + other AI 
 
 This site is a prototype built by me for Smart India Hackathon 2026 Competition .
 
-## Security
-
-Never commit:
-
-- API keys
-- OAuth secrets
-- database passwords
-- JWT secrets
-- `.env` files
-- private certificates.
 
