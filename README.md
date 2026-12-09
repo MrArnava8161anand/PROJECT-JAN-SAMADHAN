@@ -21,7 +21,8 @@ It converts community problems into a structured, traceable lifecycle from repor
 INPUT → VALIDATE → STORE → ANALYZE → MATCH → ROUTE → EXECUTE → MEASURE → VERIFY → SOLVE → LEARN
 ```
 
-The current application implements the first ten stages in code and has the data needed for verified outcomes. A persistent automated feedback/learning loop is not claimed as an implemented ML training system.
+The current application implements the first ten stages in code and has the data needed for verified outcomes.
+A persistent automated feedback/learning loop is not claimed as an implemented ML training system.
 
 ### Feel Free to use the website .
 ### ** I request you to all that DON'T PUT ANY KIND OF AMBIGUOUS , UNCERTAIN , IRRELATIVE , IRRELIVANT information or DATA on the site . ** 
@@ -55,13 +56,14 @@ Do **not** upload `node_modules` to GitHub. It is intentionally ignored.
 
 Copy `.env.example` to `.env` and fill in the values for your environment.
 
-On PowerShell:
-
+On PowerShell:-
 ```powershell
 Copy-Item .env.example .env
 ```
 
-The existing application uses Manus/Forge services for some authentication, storage, map, AI, image and voice features. Those service credentials are not included in this GitHub-ready package. If you have an existing working `.env` from the original project, keep it locally and do not commit it.
+The existing application uses Manus/Forge services for some authentication, storage, map, AI, image and voice features. 
+Those service credentials are not included in this GitHub-ready package. 
+If you have an existing working `.env` from the original project, keep it locally and do not commit it.
 
 ### 4. Create the MySQL database
 
@@ -109,11 +111,6 @@ The server automatically looks for the next available port if 3000 is already in
 
 ## Production build
 
-```bash
-pnpm build
-pnpm start
-```
-
 The production build creates `dist/`. This directory is generated and is intentionally ignored by Git.
 
 ## Useful commands
@@ -158,10 +155,10 @@ git push -u origin main
 
 ## Important: external service configuration
 
-This project is not a completely self-contained offline application. The source contains existing integrations for Manus OAuth/Forge services, S3-compatible storage, map proxying and AI-related helpers. GitHub stores the source code, but it does not store service credentials. Configure those services through `.env` on the machine/deployment where the app runs.
+This project is not a completely self-contained offline application. The source contains existing integrations for Manus OAuth/Forge services, S3-compatible storage, map proxying and AI-related helpers.
+GitHub stores the source code, but it does not store service credentials. Configure those services through `.env` on the machine/deployment where the app runs.
 
 This website or APP is built with the help of my knowledge and MANUS + other AI and then deployed on GitHub .
 
 This site is a prototype built by me for Smart India Hackathon 2026 Competition .
-
 
