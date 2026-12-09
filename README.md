@@ -162,4 +162,4 @@ This website or APP is built with the help of my knowledge and MANUS + other AI 
 
 This site is a prototype built by me for Smart India Hackathon 2026 Competition .
 
-THANK YOU
+## THANK YOU
