@@ -153,7 +153,7 @@ git remote add origin <YOUR_GITHUB_REPOSITORY_URL>
 git push -u origin main
 ```
 
-## Important: external service configuration
+## Important: External Service Configuration
 
 This project is not a completely self-contained offline application. The source contains existing integrations for Manus OAuth/Forge services, S3-compatible storage, map proxying and AI-related helpers.
 GitHub stores the source code, but it does not store service credentials. Configure those services through `.env` on the machine/deployment where the app runs.
@@ -162,3 +162,4 @@ This website or APP is built with the help of my knowledge and MANUS + other AI 
 
 This site is a prototype built by me for Smart India Hackathon 2026 Competition .
 
+THANK YOU
