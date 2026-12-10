@@ -2,8 +2,6 @@
 
 JAN-SAMADHAN is an AI-assisted civic innovation and problem-solving platform for Jharkhand. It converts community problems into a structured, traceable lifecycle from reporting and validation through matching, project execution, impact measurement, verification and resolution.
 
-> **Important:** This repository preserves the existing JAN-SAMADHAN application. The cleanup in this package is limited to local/generated files, developer documentation, environment templates and cross-platform run setup. The website UI and application source have not been redesigned.
-
 ## Technology stack
 
 - React 19 + TypeScript + Vite
@@ -22,8 +20,6 @@ JAN-SAMADHAN is an AI-assisted civic innovation and problem-solving platform for
 INPUT → VALIDATE → STORE → ANALYZE → MATCH → ROUTE → EXECUTE → MEASURE → VERIFY → SOLVE → LEARN
 ```
 
-The current application implements the first ten stages in code and has the data needed for verified outcomes. A persistent automated feedback/learning loop is not claimed as an implemented ML training system.
-
 ## Requirements
 
 Install the following on your development machine:
@@ -34,13 +30,6 @@ Install the following on your development machine:
 4. **VS Code**
 5. Git, if you will push the project to GitHub
 
-Check versions:
-
-```bash
-node -v
-pnpm -v
-git --version
-```
 
 ## First-time setup in VS Code
 
