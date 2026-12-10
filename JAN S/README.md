@@ -94,21 +94,13 @@ pnpm check
 ```bash
 pnpm dev
 ```
-
+### LOCAL HOST
 Open the URL printed by the terminal, normally:
 
 `http://localhost:3000`
 
 The server automatically looks for the next available port if 3000 is already in use.
 
-## Production build
-
-```bash
-pnpm build
-pnpm start
-```
-
-The production build creates `dist/`. This directory is generated and is intentionally ignored by Git.
 
 ## Useful commands
 
@@ -152,17 +144,6 @@ git push -u origin main
 
 ## Important: external service configuration
 
-This project is not a completely self-contained offline application. The source contains existing integrations for Manus OAuth/Forge services, S3-compatible storage, map proxying and AI-related helpers. GitHub stores the source code, but it does not store service credentials. Configure those services through `.env` on the machine/deployment where the app runs.
+This project is not a completely self-contained offline application. The source contains existing integrations for Manus OAuth/Forge services, S3-compatible storage, map proxying and AI-related helpers.
+GitHub stores the source code, but it does not store service credentials. Configure those services through `.env` on the machine/deployment where the app runs.
 
-## Security
-
-Never commit:
-
-- API keys
-- OAuth secrets
-- database passwords
-- JWT secrets
-- `.env` files
-- private certificates
-
-If a real credential has ever been pushed to a public repository, rotate it immediately.
