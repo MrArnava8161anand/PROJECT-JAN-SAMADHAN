@@ -26,7 +26,7 @@ A persistent automated feedback/learning loop is not claimed as an implemented M
 
 ### Feel Free to use the website .
 ### ** I request you to all that DON'T PUT ANY KIND OF AMBIGUOUS , UNCERTAIN , IRRELATIVE , IRRELIVANT information or DATA on the site . ** 
-Don't * MISUSE * it !! 
+**Don't * MISUSE * it !! **
 
 ## Requirements
 
@@ -38,80 +38,11 @@ Install the following on your development machine:
 4. **VS Code**
 5. Git, if you will push the project to GitHub
 
-## First-time setup in VS Code
 
-### 1. Open the project
-
-Extract the ZIP and open the folder containing `package.json` in VS Code.
-
-### 2. Install dependencies
-
-```bash
-pnpm install
-```
-
-Do **not** upload `node_modules` to GitHub. It is intentionally ignored.
-
-### 3. Configure environment variables
-
-Copy `.env.example` to `.env` and fill in the values for your environment.
-
-On PowerShell:-
-```powershell
-Copy-Item .env.example .env
-```
-
-The existing application uses Manus/Forge services for some authentication, storage, map, AI, image and voice features. 
-Those service credentials are not included in this GitHub-ready package. 
-If you have an existing working `.env` from the original project, keep it locally and do not commit it.
-
-### 4. Create the MySQL database
-
-Create a database named `jan_samadhan`. Example:
-
-```sql
-CREATE DATABASE jan_samadhan;
-```
-
-Then set `DATABASE_URL` in `.env`.
-
-### Optional: MySQL with Docker
-
-If Docker Desktop is installed:
-
-```bash
-docker compose up -d db
-```
-
-The included `docker-compose.yml` creates a development MySQL database using the credentials documented there. Make sure your `.env` `DATABASE_URL` matches it.
-
-### 5. Apply the Drizzle schema
-
-```bash
-pnpm db:push
-```
-
-### 6. Type-check
-
-```bash
-pnpm check
-```
-
-### 7. Start development mode
-
-```bash
-pnpm dev
-```
-
-Open the URL printed by the terminal, normally:
 ### LOCAL HOST LINK :
 `http://localhost:3000`
 
 The server automatically looks for the next available port if 3000 is already in use.
-
-## Production build
-
-The production build creates `dist/`. This directory is generated and is intentionally ignored by Git.
 
 ## Useful commands
 
@@ -126,24 +57,7 @@ The production build creates `dist/`. This directory is generated and is intenti
 | `pnpm test` | Run tests |
 | `pnpm format` | Format source files |
 
-## GitHub checklist
-
-Before pushing:
-
-```bash
-git status
-```
-
-Confirm that these are **not** staged:
-
-```text
-.env
-node_modules/
-dist/
-.manus-logs/
-```
-
-Then:
+## GIT cmd
 
 ```bash
 git add .
@@ -156,10 +70,15 @@ git push -u origin main
 ## Important: External Service Configuration
 
 This project is not a completely self-contained offline application. The source contains existing integrations for Manus OAuth/Forge services, S3-compatible storage, map proxying and AI-related helpers.
-GitHub stores the source code, but it does not store service credentials. Configure those services through `.env` on the machine/deployment where the app runs.
 
-This website or APP is built with the help of my knowledge and MANUS + other AI and then deployed on GitHub .
-
-This site is a prototype built by me for Smart India Hackathon 2026 Competition .
+- This website or APP is built with the help of my knowledge and MANUS + other AI and then deployed & uploaded on GitHub .
+- Learned about the SURFACE Knowledge of the  technology , languages , libraries used in making the website . 
+- This site is a prototype built by me for Smart India Hackathon 2026 Competition . *DON'T MISUSE THE WEBSITE*
 
 ## THANK YOU
+
+
+## AUTHOR
+  **ARNAVA ANAND**
+
+
