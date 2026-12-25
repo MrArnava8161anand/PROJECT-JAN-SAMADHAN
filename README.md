@@ -3,6 +3,17 @@
 JAN-SAMADHAN is an AI-assisted civic innovation and problem-solving platform for Jharkhand.
 It converts community problems into a structured, traceable lifecycle from reporting and validation through matching, project execution, impact measurement, verification and resolution.
 
+
+## 📌 Project Vision
+
+**"One Platform. One Community. Countless Solutions."**
+
+Jan Samadhan aims to transform how societal problems are identified and solved by bringing citizens, researchers, industries, and government departments together through technology and innovation.
+
+---
+
+**Developed as an initiative to promote collaborative problem-solving and sustainable societal development.**
+
 ## Technology stack
 
 - React 19 + TypeScript + Vite
@@ -27,6 +38,81 @@ A persistent automated feedback/learning loop is not claimed as an implemented M
 ### Feel Free to use the website .
 ### ** I request you to all that DON'T PUT ANY KIND OF AMBIGUOUS , UNCERTAIN , IRRELATIVE , IRRELIVANT information or DATA on the site . ** 
 **Don't * MISUSE * it !! **
+
+
+## 🛠️ Technology Stack
+
+| Technology | Purpose |
+|---|---|
+| HTML5 | Web page structure |
+| CSS3 | Styling and responsive design |
+| JavaScript | Frontend functionality |
+| React.js | User interface development |
+| TypeScript | Type-safe development |
+| Node.js | Backend runtime |
+| tRPC | Type-safe API communication |
+| Zod | Data validation |
+| Drizzle ORM | Database interaction |
+| MySQL | Database management |
+| AI Integration | Problem classification and intelligent matching |
+| Git & GitHub | Version control and collaboration |
+
+*The technologies listed represent the planned/target architecture; adjust them to match the actual implemented codebase.*
+
+---
+
+
+## 🏗️ System Architecture
+
+Jan Samadhan follows a modular architecture:
+
+```text
+              USER INTERFACE
+               (React + TS)
+                    |
+                    v
+             API COMMUNICATION
+                  (tRPC)
+                    |
+                    v
+             BACKEND SERVER
+                 (Node.js)
+                    |
+          +---------+---------+
+          |         |         |
+          v         v         v
+       VALIDATION  DATABASE   AI ENGINE
+         (Zod)    (MySQL)   (Analysis)
+          |         |         |
+          +---------+---------+
+                    |
+                    v
+             MATCHING ENGINE
+                    |
+                    v
+          PROJECT MANAGEMENT
+                    |
+                    v
+             IMPACT TRACKING
+                    |
+                    v
+               SAMADHAN AI
+```
+
+---
+
+## 💡 Our Solution
+
+Jan Samadhan provides a centralized platform where:
+
+- Citizens can report real-world problems with photographs, videos, documents, and location details.
+- AI analyzes and categorizes submitted problems based on their nature, severity, and priority.
+- Research institutions and universities can collaborate on finding innovative solutions.
+- Startups and industries can contribute funding, technology, equipment, and expertise.
+- Government departments can monitor and coordinate problem-solving activities.
+- An impact dashboard tracks the progress and effectiveness of implemented solutions.
+
+---
 
 ## Requirements
 
