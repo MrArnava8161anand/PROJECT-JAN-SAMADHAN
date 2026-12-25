@@ -9,9 +9,7 @@ It converts community problems into a structured, traceable lifecycle from repor
 **"One Platform. One Community. Countless Solutions."**
 
 Jan Samadhan aims to transform how societal problems are identified and solved by bringing citizens, researchers, industries, and government departments together through technology and innovation.
-
----
-
+--- 
 **Developed as an initiative to promote collaborative problem-solving and sustainable societal development.**
 
 ## Technology stack
@@ -35,7 +33,7 @@ INPUT → VALIDATE → STORE → ANALYZE → MATCH → ROUTE → EXECUTE → MEA
 The current application implements the first ten stages in code and has the data needed for verified outcomes.
 A persistent automated feedback/learning loop is not claimed as an implemented ML training system.
 
-### Feel Free to use the website .
+### Feel Free to explore the website .
 ### ** I request you to all that DON'T PUT ANY KIND OF AMBIGUOUS , UNCERTAIN , IRRELATIVE , IRRELIVANT information or DATA on the site . ** 
 **Don't * MISUSE * it !! **
 
@@ -112,17 +110,6 @@ Jan Samadhan provides a centralized platform where:
 
 ---
 
-## Requirements
-
-Install the following on your development machine:
-
-1. **Node.js 22 LTS**
-2. **pnpm 10**
-3. **MySQL 8.x** (or Docker Desktop if you prefer the included MySQL container)
-4. **VS Code**
-5. Git, if you will push the project to GitHub
-
-
 ### LOCAL HOST LINK :
 `http://localhost:3000`
 
@@ -164,5 +151,3 @@ This project is not a completely self-contained offline application. The source 
 
 ## AUTHOR
   **ARNAVA ANAND**
-
-
