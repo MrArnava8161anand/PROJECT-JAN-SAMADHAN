@@ -8,7 +8,7 @@ It converts community problems into a structured, traceable lifecycle from repor
 
 **"One Platform. One Community. Countless Solutions."**
 
-Jan Samadhan aims to transform how societal problems are identified and solved by bringing citizens, researchers, industries, and government departments together through technology and innovation.
+- Jan Samadhan aims to transform how societal problems are identified and solved by bringing citizens, researchers, industries, and government departments together through technology and innovation.
 --- 
 **Developed as an initiative to promote collaborative problem-solving and sustainable societal development.**
 
