@@ -57,8 +57,6 @@ A persistent automated feedback/learning loop is not claimed as an implemented M
 | AI Integration | Problem classification and intelligent matching |
 | Git & GitHub | Version control and collaboration |
 
-*The technologies listed represent the planned/target architecture; adjust them to match the actual implemented codebase.*
-
 ---
 
 
